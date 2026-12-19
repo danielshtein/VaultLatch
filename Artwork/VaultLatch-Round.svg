@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>VaultLatch — Garnet</title>
+<desc>Frosted glass padlock. Lock geometry adapted from Tabler Icons, lock (filled), MIT license.</desc>
+<defs>
+ <path id="tile" d="M512 100H384 C284 100 234 110 190 142 C170 156 156 170 142 190 C110 234 100 284 100 384 V640 C100 740 110 790 142 834 C156 854 170 868 190 882 C234 914 284 924 384 924 H640 C740 924 790 914 834 882 C854 868 868 854 882 834 C914 790 924 740 924 640 V384 C924 284 914 234 882 190 C868 170 854 156 834 142 C790 110 740 100 640 100Z"/>
+ <clipPath id="crop"><use xlink:href="#tile"/></clipPath>
+ <filter id="f2" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="2.2"/></filter>
+ <filter id="f6" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="6"/></filter>
+ <filter id="f12" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="12"/></filter>
+ <filter id="f24" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="24"/></filter>
+ <filter id="f42" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="42"/></filter>
+ <linearGradient id="wine" x1="30%" y1="0%" x2="70%" y2="100%">
+  <stop stop-color="#940f36"/><stop offset=".45" stop-color="#670725"/><stop offset="1" stop-color="#35051a"/>
+ </linearGradient>
+ <radialGradient id="light" cx=".1" cy="0" r=".92">
+  <stop stop-color="#ff8294"/><stop offset=".38" stop-color="#ff4257" stop-opacity=".49"/><stop offset="1" stop-color="#ef164d" stop-opacity="0"/>
+ </radialGradient>
+ <radialGradient id="reflex" cx=".93" cy=".87" r=".68">
+  <stop stop-color="#d11e4c"/><stop offset=".5" stop-color="#ac0b39" stop-opacity=".52"/><stop offset="1" stop-color="#bd064a" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="wave" x1=".7" y1="0" x2=".95" y2=".79">
+  <stop stop-color="#ff3357" stop-opacity="0"/><stop offset=".5" stop-color="#e21a46" stop-opacity=".55"/><stop offset="1" stop-color="#3c001b" stop-opacity=".85"/>
+ </linearGradient>
+ <linearGradient id="rim" x1=".1" y1="0" x2=".9" y2="1">
+  <stop stop-color="#fff5ec" stop-opacity=".95"/><stop offset=".18" stop-color="#ffc2be" stop-opacity=".68"/><stop offset=".42" stop-color="#ffa6d2" stop-opacity=".05"/><stop offset=".66" stop-color="#ffbcde" stop-opacity=".13"/><stop offset="1" stop-color="#ffbdaf" stop-opacity=".82"/>
+ </linearGradient>
+ <linearGradient id="arch" x1=".15" y1="0" x2=".88" y2="1">
+  <stop stop-color="#fffafd"/><stop offset=".4" stop-color="#ffe2e6"/><stop offset=".81" stop-color="#e8abbf"/><stop offset="1" stop-color="#ba708c"/>
+ </linearGradient>
+ <linearGradient id="archlight" x1=".12" x2=".78" y1=".1" y2=".85">
+  <stop stop-color="white"/><stop offset=".35" stop-color="white" stop-opacity=".38"/><stop offset=".78" stop-color="white" stop-opacity=".04"/><stop offset="1" stop-color="#fffafa" stop-opacity=".48"/>
+ </linearGradient>
+ <linearGradient id="ice" x1=".1" y1="0" x2=".62" y2="1">
+  <stop stop-color="#fff8f8" stop-opacity=".99"/><stop offset=".34" stop-color="#fff5f9" stop-opacity=".84"/><stop offset=".75" stop-color="#ffe4ef" stop-opacity=".68"/><stop offset="1" stop-color="#ffcede" stop-opacity=".66"/>
+ </linearGradient>
+ <radialGradient id="milk" cx="1" cy=".9" r=".9">
+  <stop stop-color="#fff9fc" stop-opacity=".73"/><stop offset=".6" stop-color="#fff0f8" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2=".92" y2="1">
+  <stop stop-color="#fff"/><stop offset=".18" stop-color="white"/><stop offset=".36" stop-color="#fff" stop-opacity=".4"/><stop offset=".63" stop-color="#fff4fa" stop-opacity=".15"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#ffe9f3"/>
+ </linearGradient>
+ <linearGradient id="core" x1=".15" y1="0" x2=".8" y2="1">
+  <stop stop-color="#47031b"/><stop offset=".55" stop-color="#730e32"/><stop offset="1" stop-color="#b6194b"/>
+ </linearGradient>
+ <path id="bow" d="M398 475V370a114 114 0 0 1 228 0V475"/>
+ <path id="body" d="M415 444H609 C652 444 671 448 689 461 C712 477 722 501 722 550 V656 C722 705 712 729 689 745 C671 758 652 762 609 762 H415 C372 762 353 758 335 745 C312 729 302 705 302 656 V550 C302 501 312 477 335 461 C353 448 372 444 415 444Z"/>
+ <clipPath id="frost"><use xlink:href="#body"/></clipPath>
+ <g id="mass"><use xlink:href="#bow" fill="none" stroke="#270012" stroke-width="44"/><use xlink:href="#body" fill="#260010"/></g>
+</defs>
+<!-- A transparent 1024 pt canvas with an inset, continuous-corner tile. -->
+<use xlink:href="#tile" transform="translate(0 16)" fill="#1e0613" opacity=".23" filter="url(#f12)"/>
+<use xlink:href="#tile" transform="translate(0 6)" opacity=".15" filter="url(#f2)"/>
+<use xlink:href="#tile" fill="url(#wine)"/>
+<g clip-path="url(#crop)">
+ <use xlink:href="#tile" fill="url(#light)" opacity=".53"/>
+ <path d="M-25 910 C240 365 775 690 1050 45V1090H-25Z" fill="#42031d" opacity=".47" filter="url(#f42)"/>
+ <use xlink:href="#tile" fill="url(#reflex)" opacity=".77"/>
+ <path d="M-60 1050C255 492 615 907 1074 266V1140H-60Z" fill="url(#wave)" filter="url(#f24)" opacity=".84"/>
+ <path d="M-75 1026C450 754 750 1027 1115 295" fill="none" stroke="#ff375b" opacity=".46" stroke-width="82" filter="url(#f42)"/>
+ <use xlink:href="#tile" fill="none" stroke="#470019" stroke-width="28" opacity=".48" filter="url(#f12)"/>
+ <use xlink:href="#tile" fill="none" stroke="url(#rim)" stroke-width="24" filter="url(#f6)" opacity=".46"/>
+ <use xlink:href="#tile" fill="none" stroke="url(#rim)" stroke-width="7"/>
+ <use xlink:href="#tile" fill="none" stroke="#360415" stroke-width="2.5" opacity=".24"/>
+</g>
+<use xlink:href="#mass" transform="translate(1 29)" opacity=".41" filter="url(#f24)"/>
+<use xlink:href="#mass" transform="translate(0 9)" opacity=".34" filter="url(#f6)"/>
+<g fill="none">
+ <use xlink:href="#bow" stroke="url(#arch)" stroke-width="44" opacity=".95"/>
+ <use xlink:href="#bow" stroke="url(#archlight)" stroke-width="26" opacity=".97" filter="url(#f6)"/>
+ <path d="M377 454V370a135 135 0 0 1 270 0V453" stroke="url(#edge)" stroke-width="3.5"/>
+ <path d="M419 454V370a93 93 0 0 1 186 0V453" stroke="url(#edge)" stroke-width="3" opacity=".77"/>
+</g>
+<use xlink:href="#body" transform="translate(0 5)" fill="#ce7993" opacity=".75"/>
+<use xlink:href="#body" fill="url(#ice)"/>
+<g clip-path="url(#frost)">
+ <use xlink:href="#body" fill="url(#milk)"/>
+ <path d="M221 841C415 590 561 784 836 480V948H221Z" fill="#ffb5d4" opacity=".34" filter="url(#f24)"/>
+ <path d="M214 672C380 505 580 666 855 399V298H214Z" fill="white" opacity=".35" filter="url(#f24)"/>
+ <use xlink:href="#body" fill="none" stroke="#bb547b" opacity=".19" stroke-width="25" filter="url(#f12)"/>
+ <use xlink:href="#body" fill="none" stroke="url(#edge)" opacity=".92" stroke-width="22" filter="url(#f6)"/>
+ <use xlink:href="#body" fill="none" stroke="url(#edge)" stroke-width="9"/>
+</g>
+<circle cx="512" cy="607" r="52" fill="white" opacity=".9" filter="url(#f6)"/>
+<circle cx="512" cy="598" r="51" fill="#9d3359" opacity=".43" filter="url(#f6)"/>
+<circle cx="512" cy="602" r="50" fill="url(#core)" stroke="url(#edge)" stroke-width="4" transform="rotate(180 512 603)"/>
+<circle cx="512" cy="604" r="47.7" fill="url(#core)"/>
+</svg>
